@@ -1,12 +1,12 @@
-import { FontAwesome5 } from "@expo/vector-icons";
+import DisplayMode from "@/components/DisplayMode";
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.container}>
-      <View style={styles.content}>
+      {/* <View style={styles.content}>
         <FontAwesome5 name="home" size={80} color="#3182CE" />
         <Text style={styles.title}>Trang chủ</Text>
         <Text style={styles.subtitle}>
@@ -15,7 +15,10 @@ export default function HomeScreen() {
         <Text style={styles.instructions}>
           Chọn một tab bên dưới để bắt đầu.
         </Text>
-      </View>
+      </View> */}
+      {/* <Couter></Couter> */}
+      {/* <Random></Random> */}
+      <DisplayMode></DisplayMode>
     </SafeAreaView>
   );
 }
